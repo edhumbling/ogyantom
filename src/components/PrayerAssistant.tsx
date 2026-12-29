@@ -45,7 +45,7 @@ type ChatToast = {
   message: string;
 };
 
-const logo = "/brand/ogya-ntom-prayer-logo.png";
+const logo = "/brand/fire-remnant-clan-logo.png";
 const welcomeSuggestions = [
   "Pray with me",
   "Prayer watch times",
@@ -953,10 +953,10 @@ export function PrayerAssistant() {
         <form
           className="prayer-chat-collapsed"
           onSubmit={handleSubmit}
-          aria-label="Open Ogya Ntom prayer assistant"
+          aria-label="Open FRC prayer assistant"
         >
           <label className="sr-only" htmlFor={`${inputId}-collapsed`}>
-            Ask Ogya Ntom Prayer Assistant
+            Ask FRC Prayer Assistant
           </label>
           <Image
             src={logo}
@@ -988,7 +988,7 @@ export function PrayerAssistant() {
         type="button"
         className={`prayer-chat-mobile-trigger ${isOpen ? "hidden" : ""}`}
         onClick={openChat}
-        aria-label="Open Ogya Ntom prayer assistant"
+        aria-label="Open FRC prayer assistant"
       >
         <span className="prayer-chat-trigger-ring" aria-hidden="true" />
         <Image src={logo} alt="" width={52} height={52} priority />
@@ -1022,7 +1022,7 @@ export function PrayerAssistant() {
               <div className="prayer-chat-brand">
                 <Image src={logo} alt="" width={44} height={44} priority />
                 <div>
-                  <h2 id={`${inputId}-title`}>Ogya Ntom Prayer Assistant</h2>
+                  <h2 id={`${inputId}-title`}>FRC Prayer Assistant</h2>
                   <p>Prayer, Scripture, ministry support</p>
                 </div>
               </div>
@@ -1227,7 +1227,7 @@ export function PrayerAssistant() {
               )}
               <form className="prayer-chat-composer" onSubmit={handleSubmit}>
                 <label className="sr-only" htmlFor={inputId}>
-                  Message Ogya Ntom Prayer Assistant
+                  Message FRC Prayer Assistant
                 </label>
                 <textarea
                   ref={inputRef}

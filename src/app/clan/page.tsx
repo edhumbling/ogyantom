@@ -13,17 +13,17 @@ import { AutoScrollRail } from "@/components/AutoScrollRail";
 import { opaninFullName, prayerWatches } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Prayer Army",
+  title: "The Clan",
   description:
-    "Join the Ogya Ntom Prayer Army rhythm for morning and evening intercession, covering, and spiritual formation.",
+    "Join the Fire Remnant Clan rhythm for morning and evening intercession, covering, and spiritual formation.",
 };
 
-const armyScriptures = [
+const clanScriptures = [
   {
     reference: "Acts 1:14",
     quote: "These all continued with one accord in prayer.",
     meaning:
-      "The army gathers online with one accord, not as spectators, but as believers carrying one burden before God.",
+      "The clan gathers online with one accord, not as spectators, but as believers carrying one burden before God.",
   },
   {
     reference: "Isaiah 62:6-7",
@@ -45,7 +45,7 @@ const armyScriptures = [
   },
 ];
 
-export default function PrayerArmyPage() {
+export default function ClanPage() {
   return (
     <main className="testimony-page prayer-watch-page">
       <section className="testimony-hero">
@@ -61,9 +61,9 @@ export default function PrayerArmyPage() {
         </div>
         <div className="testimony-hero-inner">
           <div className="testimony-hero-copy">
-            <p className="testimony-kicker">Prayer Army</p>
-            <h1>A disciplined army of prayer.</h1>
-            <p className="prayer-army-hero-long mobile-flow-long">
+            <p className="testimony-kicker">The Clan</p>
+            <h1>A disciplined clan of prayer.</h1>
+            <p className="clan-hero-long mobile-flow-long">
               A remnant of hundreds of prayer warriors covenanting together
               through WhatsApp, Telegram, Google Meet, and other online mediums
               for fervent intercession under watchful leadership.
@@ -78,8 +78,8 @@ export default function PrayerArmyPage() {
                   Send Prayer Request
                 </span>
               </Link>
-              <a href="#army-rhythm" className="testimony-secondary-cta">
-                View Army Rhythm
+              <a href="#clan-rhythm" className="testimony-secondary-cta">
+                View Clan Rhythm
                 <ArrowDown size={17} weight="bold" />
               </a>
             </div>
@@ -87,9 +87,9 @@ export default function PrayerArmyPage() {
         </div>
       </section>
 
-      <section className="prayer-army-remnant-section px-5 py-16 sm:px-8 lg:px-10">
-        <div className="prayer-army-architecture mx-auto max-w-7xl">
-          <article className="prayer-army-arch-panel prayer-army-arch-panel-dark">
+      <section className="clan-remnant-section px-5 py-16 sm:px-8 lg:px-10">
+        <div className="clan-architecture mx-auto max-w-7xl">
+          <article className="clan-arch-panel clan-arch-panel-dark">
             <div className="ministry-card-icon" aria-hidden="true">
               <UsersThree size={34} weight="bold" />
             </div>
@@ -100,25 +100,25 @@ export default function PrayerArmyPage() {
               Hundreds covenanting together in prayer.
             </h2>
             <p className="mobile-flow-long mt-6 text-lg leading-8">
-              Ogya Ntom Prayer Army is more than a meeting time. It is a
+              Fire Remnant Clan is more than a meeting time. It is a
               covenant rhythm where hundreds of members gather through online
               channels to carry families, urgent needs, testimonies, nations,
-              and spiritual growth before God. The army is scattered by
+              and spiritual growth before God. The clan is scattered by
               location, but united by burden.
             </p>
           </article>
 
-          <article className="prayer-army-arch-panel">
+          <article className="clan-arch-panel">
             <div className="ministry-card-icon" aria-hidden="true">
               <Fire size={34} weight="bold" />
             </div>
-            <p className="mt-8 text-sm font-bold uppercase tracking-[0.25em] text-[#0d3a27]">
+            <p className="mt-8 text-sm font-bold uppercase tracking-[0.25em] text-[#3a0d27]">
               Fervent Prayer
             </p>
             <h2 className="font-display mt-5 text-4xl font-light leading-none tracking-tighter sm:text-5xl">
               The fire is carried with order, humility, and faith.
             </h2>
-            <p className="mobile-flow-long mt-6 text-lg leading-8 text-[#506157]">
+            <p className="mobile-flow-long mt-6 text-lg leading-8 text-[#615057]">
               This remnant is not built on performance. It is built on believers
               who return to the watch with faith when others grow tired, who
               pray with compassion when needs are heavy, and who believe that
@@ -128,12 +128,12 @@ export default function PrayerArmyPage() {
         </div>
 
         <AutoScrollRail
-          ariaLabel="army scriptures"
-          className="prayer-army-scripture-ribbon"
+          ariaLabel="clan scriptures"
+          className="clan-scripture-ribbon"
           shellClassName="mx-auto mt-5 max-w-7xl"
         >
-          {armyScriptures.map((scripture) => (
-            <article key={scripture.reference} className="prayer-army-scripture-line">
+          {clanScriptures.map((scripture) => (
+            <article key={scripture.reference} className="clan-scripture-line">
               <p>{scripture.reference}</p>
               <blockquote>{scripture.quote}</blockquote>
               <span>{scripture.meaning}</span>
@@ -142,7 +142,7 @@ export default function PrayerArmyPage() {
         </AutoScrollRail>
       </section>
 
-      <section id="army-rhythm" className="testimony-ledger-section">
+      <section id="clan-rhythm" className="testimony-ledger-section">
         <div className="testimony-section-head">
           <div>
             <p className="testimony-kicker testimony-kicker-dark">
@@ -151,7 +151,7 @@ export default function PrayerArmyPage() {
             <h2>Morning and evening coverage.</h2>
           </div>
           <p className="mobile-flow-long">
-            The army rhythm gives people a clear time to gather, a shared
+            The clan rhythm gives people a clear time to gather, a shared
             language for agreement, and a steady covering for requests carried
             by the ministry.
           </p>
@@ -185,7 +185,7 @@ export default function PrayerArmyPage() {
         <div className="ministry-community-cta-shell mx-auto max-w-7xl">
           <div>
             <p className="ministry-community-kicker">Prayer Covering</p>
-            <h2 className="font-display">Bring the matter to the army.</h2>
+            <h2 className="font-display">Bring the matter to the clan.</h2>
             <p className="mobile-flow-long">
               Prayer requests now have a dedicated route so people can submit
               needs clearly without mixing them into general contact.

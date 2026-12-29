@@ -90,9 +90,9 @@ export function SiteHeader() {
             {desktopNavItems.map((item) => {
               const active =
                 pathname === item.href ||
-                (item.href === "/prayer-army" && pathname === "/global-prayer-coverage");
+                (item.href === "/clan" && pathname === "/global-prayer-coverage");
 
-              if (item.href === "/prayer-army") {
+              if (item.href === "/clan") {
                 return (
                   <div key={item.href} className="header-nav-menu">
                     <Link
@@ -108,7 +108,7 @@ export function SiteHeader() {
                       <span>{item.label}</span>
                       <CaretDown className="header-nav-caret" size={13} weight="bold" aria-hidden="true" />
                     </Link>
-                    <div className="header-nav-submenu" aria-label="Prayer Army submenu">
+                    <div className="header-nav-submenu" aria-label="The Clan submenu">
                       <Link
                         href="/global-prayer-coverage"
                         className={
@@ -227,7 +227,7 @@ export function SiteHeader() {
                   <X size={17} weight="bold" aria-hidden="true" />
                 </button>
               </div>
-              <p className="mobile-menu-kicker">Fire here! Fire there!</p>
+              <p className="mobile-menu-kicker">Preserved by Grace • Ignited by Fire • United in Purpose</p>
               {mobileNavItems.map((item) => {
                 const active = pathname === item.href;
                 return (

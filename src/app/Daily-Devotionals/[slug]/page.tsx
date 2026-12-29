@@ -48,9 +48,9 @@ export default async function DailyDevotionalPage({ params }: DailyDevotionalPag
 
   if (!devotional) {
     return (
-      <main className="bg-[#e6ebe7] px-5 pt-36 pb-20 text-[#07120d] sm:px-8 lg:px-10 lg:pt-48">
+      <main className="bg-[#e6ebe7] px-5 pt-36 pb-20 text-[#12070d] sm:px-8 lg:px-10 lg:pt-48">
         <div className="glass-panel mx-auto max-w-4xl p-8">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0d3a27]">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#3a0d27]">
             Daily Devotional
           </p>
           <h1 className="font-display mt-5 text-5xl font-light leading-none tracking-normal">
@@ -58,7 +58,7 @@ export default async function DailyDevotionalPage({ params }: DailyDevotionalPag
           </h1>
           <Link
             href="/Daily-Devotionals"
-            className="mt-8 inline-flex min-h-10 items-center gap-2 text-sm font-bold text-[#0d3a27]"
+            className="mt-8 inline-flex min-h-10 items-center gap-2 text-sm font-bold text-[#3a0d27]"
           >
             <ArrowLeft size={18} weight="bold" />
             Back to Daily Fire
@@ -76,8 +76,8 @@ export default async function DailyDevotionalPage({ params }: DailyDevotionalPag
         <section className="testimony-hero">
           <div className="testimony-hero-media">
             <Image
-              src="/brand/ogya-ntom-prayer-logo.png"
-              alt="Ogya Ntom Prayer Army logo"
+              src="/brand/fire-remnant-clan-logo.png"
+              alt="Fire Remnant Clan logo"
               fill
               sizes="100vw"
               className="object-contain object-center p-10 opacity-90 lg:object-contain lg:object-right lg:p-16"

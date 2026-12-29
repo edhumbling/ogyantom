@@ -11,7 +11,7 @@ Canonical site: ${SITE_URL}
 
 ## Primary Pages
 - Home: ${SITE_URL}/
-- Prayer Army: ${SITE_URL}/prayer-army
+- The Clan: ${SITE_URL}/clan
 - Prayer Request: ${SITE_URL}/prayer-request
 - Give / Support: ${SITE_URL}/support
 - Ministry: ${SITE_URL}/ministry
@@ -23,14 +23,14 @@ Canonical site: ${SITE_URL}
 - Contact: ${SITE_URL}/contact
 
 ## About
-Ogya Ntom Prayer Army is led by Watchman Opanin Thomas. The ministry gathers believers through online prayer watches, prayer requests, teaching, testimony, and practical compassion.
+Fire Remnant Clan is led by Watchman Opanin Thomas. The ministry gathers believers through online prayer watches, prayer requests, teaching, testimony, and practical compassion.
 
 ## Direct Answers
 - Official site name: ${SITE_NAME}
 - Canonical URL: ${SITE_URL}
 - Leader: Watchman Opanin Thomas
-- Ministry type: Online Christian prayer ministry and prayer army
-- Main actions: join the Prayer Army, send a prayer request, read testimonies, learn from prayer teachings and daily devotionals, support ministry compassion work
+- Ministry type: Online Christian prayer ministry and clan
+- Main actions: join the Clan, send a prayer request, read testimonies, learn from prayer teachings and daily devotionals, support ministry compassion work
 - Prayer rhythm: morning and evening online prayer watches
 
 ## Entity Topics

@@ -1,21 +1,23 @@
-export const SITE_NAME = "Ogya Ntom Prayer Army";
-export const SITE_SHORT_NAME = "Ogyantom Prayer";
-export const SITE_ALT_NAMES = ["Ogyantom Prayer", "Ogya Ntom", "Ogya Ntom Prayer"] as const;
+export const SITE_NAME = "Fire Remnant Clan";
+export const SITE_SHORT_NAME = "FRC";
+export const SITE_ALT_NAMES = ["FRC", "Fire Remnant Clan (FRC)"] as const;
+export const SITE_SLOGAN =
+  "Preserved by Grace \u2022 Ignited by Fire \u2022 United in Purpose";
 export const SITE_DOMAIN = "ogyantomprayer.works";
 export const SITE_URL = `https://${SITE_DOMAIN}`;
 export const SITE_LOGO_PATH = "/icon.png";
-export const SITE_BRAND_LOGO_PATH = "/brand/ogya-ntom-prayer-logo.png";
+export const SITE_BRAND_LOGO_PATH = "/brand/fire-remnant-clan-logo.png";
 export const SITE_OG_IMAGE_PATH = "/opengraph-image";
 
 export const SITE_DESCRIPTION =
-  "Ogya Ntom Prayer Army is an online prayer ministry led by Watchman Opanin Thomas, connecting people through prayer, testimony, formation, and practical compassion.";
+  "Fire Remnant Clan (FRC) is an online prayer ministry led by Watchman Opanin Thomas. Preserved by Grace, Ignited by Fire, United in Purpose: connecting people through prayer, testimony, formation, and practical compassion.";
 
 export const SITE_KEYWORDS = [
-  "Ogya Ntom Prayer Army",
-  "Ogyantom Prayer",
-  "Ogya Ntom",
-  "Ogya Ntom Prayer",
-  "Ogya Ntom Prayer Works",
+  "Fire Remnant Clan",
+  "FRC",
+  "Fire Remnant Clan FRC",
+  "Preserved by Grace Ignited by Fire United in Purpose",
+  "remnant clan prayer ministry",
   "Watchman Opanin Thomas",
   "Opanin Thomas prayer ministry",
   "Chief Prayer Warrior Opanin Thomas",
@@ -25,8 +27,8 @@ export const SITE_KEYWORDS = [
   "prayer request",
   "send prayer request online",
   "confidential prayer request",
-  "prayer army",
-  "Prayer Army Ghana",
+  "prayer clan",
+  "Fire Remnant Clan Ghana",
   "Christian prayer community",
   "Christian intercession online",
   "Ghana prayer ministry",

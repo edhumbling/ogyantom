@@ -12,7 +12,7 @@ import type { PhilanthropyUpdate } from "@/sanity/types";
 export const metadata = {
   title: "Philanthropy",
   description:
-    "Giving updates from Ogya Ntom Prayer Army highlighting support to widows, orphans, and vulnerable families.",
+    "Giving updates from Fire Remnant Clan highlighting support to widows, orphans, and vulnerable families.",
 };
 
 export const revalidate = 60;

@@ -8,7 +8,7 @@ import { contactDetails, opaninFullName } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Prayer Request",
   description:
-    "Submit a prayer request directly to Ogya Ntom Prayer Army for confidential prayer covering and follow-up.",
+    "Submit a prayer request directly to Fire Remnant Clan for confidential prayer covering and follow-up.",
 };
 
 export default function PrayerRequestPage() {
@@ -40,8 +40,8 @@ export default function PrayerRequestPage() {
                   <ArrowDown size={17} weight="bold" />
                 </span>
               </a>
-              <Link href="/prayer-army" className="testimony-secondary-cta">
-                Prayer Army
+              <Link href="/clan" className="testimony-secondary-cta">
+                The Clan
               </Link>
             </div>
           </div>
@@ -52,7 +52,7 @@ export default function PrayerRequestPage() {
         <div className="testimony-submit-shell">
           <div className="testimony-submit-copy">
             <p className="testimony-kicker">Dedicated Request Route</p>
-            <h2>Let the army stand with you.</h2>
+            <h2>Let the clan stand with you.</h2>
             <p>
               Share only what you are comfortable sharing. The request is routed
               for prayerful attention, confidentiality, and ministry follow-up

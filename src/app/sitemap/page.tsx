@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { armyPillars, coreValues } from "@/lib/site";
+import { clanPillars, coreValues } from "@/lib/site";
 import { givingOptions } from "@/lib/giving";
 import { seededDailyDevotionals } from "@/lib/dailyDevotionalSeed";
 import { sanityFetch } from "@/sanity/client";
@@ -15,7 +15,7 @@ import type { DailyDevotional, Event, PhilanthropyUpdate, Post } from "@/sanity/
 export const metadata: Metadata = {
   title: "HTML Sitemap",
   description:
-    "A categorized HTML sitemap for Ogya Ntom Prayer Army pages, teachings, events, outreach updates, legal pages, and crawler resources.",
+    "A categorized HTML sitemap for Fire Remnant Clan pages, teachings, events, outreach updates, legal pages, and crawler resources.",
   alternates: {
     canonical: "/sitemap",
   },
@@ -43,12 +43,12 @@ const mainRoutes: SitemapLink[] = [
   {
     href: "/",
     label: "Home",
-    text: "Ogya Ntom Prayer Army overview, prayer rhythm, and ministry pathways.",
+    text: "Fire Remnant Clan overview, prayer rhythm, and ministry pathways.",
   },
   {
-    href: "/prayer-army",
-    label: "Prayer Army",
-    text: "Morning and evening watch details for the online prayer army.",
+    href: "/clan",
+    label: "The Clan",
+    text: "Morning and evening watch details for the online prayer clan.",
   },
   {
     href: "/global-prayer-coverage",
@@ -93,7 +93,7 @@ const mainRoutes: SitemapLink[] = [
   {
     href: "/support",
     label: "Give / Support",
-    text: "Ways to support the prayer army and outreach work.",
+    text: "Ways to support the clan and outreach work.",
   },
   {
     href: "/contact",
@@ -206,14 +206,14 @@ export default async function HtmlSitemapPage() {
     },
     {
       title: "Formation",
-      description: "Core values and prayer-army pillars with individual detail pages.",
+      description: "Core values and clan pillars with individual detail pages.",
       links: [
         ...coreValues.map((value) => ({
           href: `/core-values/${value.slug}`,
           label: value.title,
           text: value.text,
         })),
-        ...armyPillars.map((pillar) => ({
+        ...clanPillars.map((pillar) => ({
           href: `/pillars/${pillar.slug}`,
           label: pillar.title,
           text: pillar.text,
@@ -296,7 +296,7 @@ export default async function HtmlSitemapPage() {
           <p className="sitemap-kicker">Crawlable Route Index</p>
           <h1>HTML Sitemap</h1>
           <p>
-            All public Ogya Ntom Prayer Army routes are grouped here so visitors,
+            All public Fire Remnant Clan routes are grouped here so visitors,
             search engines, and AI crawlers can reach the full site from a single
             plain HTML page.
           </p>

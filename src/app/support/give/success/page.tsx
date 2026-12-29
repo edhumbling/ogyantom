@@ -6,7 +6,7 @@ import { absoluteUrl } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Thank You for Giving",
   description:
-    "Thank you for supporting Ogya Ntom Prayer Army. May God bless you abundantly.",
+    "Thank you for supporting Fire Remnant Clan. May God bless you abundantly.",
   alternates: {
     canonical: "/support/give/success",
   },
@@ -31,7 +31,7 @@ export default function GivingSuccessPage() {
           </div>
           <p className="giving-success-kicker">Payment Successful</p>
           <h1 id="giving-success-title" className="font-display">
-            Thank you for standing with Ogya Ntom Prayer Army.
+            Thank you for standing with Fire Remnant Clan.
           </h1>
           <p>
             Your giving has been received with gratitude. May the Lord bless

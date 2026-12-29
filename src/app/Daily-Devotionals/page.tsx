@@ -16,7 +16,7 @@ import type { DailyDevotional } from "@/sanity/types";
 export const metadata = {
   title: "Daily Fire",
   description:
-    "Daily Fire devotionals with Scripture, reflection, prayer, and practice from Ogya Ntom Prayer Army.",
+    "Daily Fire devotionals with Scripture, reflection, prayer, and practice from Fire Remnant Clan.",
 };
 
 export const revalidate = 60;
@@ -66,8 +66,8 @@ export default async function DailyDevotionalsPage({
       <section className="testimony-hero">
         <div className="testimony-hero-media">
           <Image
-            src="/brand/ogya-ntom-prayer-logo.png"
-            alt="Ogya Ntom Prayer Army logo"
+            src="/brand/fire-remnant-clan-logo.png"
+            alt="Fire Remnant Clan logo"
             fill
             sizes="100vw"
             className="object-contain object-center p-10 opacity-90 lg:object-contain lg:object-right lg:p-16"
@@ -80,7 +80,7 @@ export default async function DailyDevotionalsPage({
             <h1>Daily Fire for the watch.</h1>
             <p>
               Scripture, reflection, prayer, and a practical step for each day,
-              co-written with Watchman Opanin Thomas for the Ogya Ntom Prayer Army.
+              co-written with Watchman Opanin Thomas for the Fire Remnant Clan.
             </p>
           </div>
         </div>

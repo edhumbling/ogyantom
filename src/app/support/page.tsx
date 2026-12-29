@@ -16,7 +16,7 @@ import { contactDetails, opaninFullName } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Give / Support",
   description:
-    "Support Ogya Ntom Prayer Army through cash, digital giving, or gifts in kind.",
+    "Support Fire Remnant Clan through cash, digital giving, or gifts in kind.",
 };
 
 const supportWays = [
@@ -118,7 +118,7 @@ export default function SupportPage() {
             <p>
               Members and partners can support according to capacity: a single
               gift for immediate ministry needs, or recurring support that helps
-              the prayer army serve consistently month after month.
+              the clan serve consistently month after month.
             </p>
           </div>
         </div>
@@ -162,7 +162,7 @@ export default function SupportPage() {
               <p className="testimony-kicker testimony-kicker-dark">
                 Ministry Handles
               </p>
-              <h2>Follow the prayer army online.</h2>
+              <h2>Follow the clan online.</h2>
             </div>
             <p>
               Stay close to ministry updates, prayer moments, and public

@@ -3,7 +3,7 @@
   min-height: 100svh;
   overflow: hidden;
   background:
-    radial-gradient(circle at 50% 50%, rgba(13, 58, 39, 0.18), transparent 42rem),
+    radial-gradient(circle at 50% 50%, rgba(58, 13, 39, 0.18), transparent 42rem),
     #030604;
   color: #fff8e8;
   isolation: isolate;
@@ -21,7 +21,7 @@
   border-radius: 0.42rem;
   background: #fff8e8;
   padding: 0 0.9rem;
-  color: #07120d;
+  color: #12070d;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -34,9 +34,9 @@
 }
 
 .global-prayer-skip:focus-visible {
-  outline: 2px solid #34f5a4;
+  outline: 2px solid #ff9a3c;
   outline-offset: 3px;
-  box-shadow: 0 0 0 4px rgba(52, 245, 164, 0.18);
+  box-shadow: 0 0 0 4px rgba(255, 154, 60, 0.18);
   transform: translateY(0);
 }
 
@@ -48,7 +48,7 @@
 
 .global-prayer-map {
   z-index: 1;
-  background: #07120d;
+  background: #12070d;
 }
 
 .global-prayer-vignette {
@@ -112,14 +112,14 @@
 .global-prayer-back:focus-visible {
   border-color: rgba(207, 180, 95, 0.72);
   background: #fff8e8;
-  color: #07120d;
+  color: #12070d;
   box-shadow:
     0 0 0 4px rgba(207, 180, 95, 0.17),
     0 18px 42px rgba(0, 0, 0, 0.3);
 }
 
 .global-prayer-back:focus-visible {
-  outline: 2px solid #34f5a4;
+  outline: 2px solid #ff9a3c;
   outline-offset: 3px;
 }
 
@@ -179,7 +179,7 @@
   z-index: 16;
   min-height: 1.85rem;
   max-width: 16rem;
-  border: 1px solid rgba(52, 245, 164, 0.18);
+  border: 1px solid rgba(255, 154, 60, 0.18);
   border-radius: 999px;
   background: rgba(3, 6, 4, 0.62);
   padding: 0.38rem 0.66rem;
@@ -299,14 +299,14 @@
 .global-prayer-ledger button:hover,
 .global-prayer-ledger button:focus-visible,
 .global-prayer-ledger button[aria-pressed="true"] {
-  border-color: rgba(52, 245, 164, 0.42);
-  background: rgba(52, 245, 164, 0.12);
+  border-color: rgba(255, 154, 60, 0.42);
+  background: rgba(255, 154, 60, 0.12);
   color: #ffffff;
-  box-shadow: 0 0 0 3px rgba(52, 245, 164, 0.1);
+  box-shadow: 0 0 0 3px rgba(255, 154, 60, 0.1);
 }
 
 .global-prayer-ledger button:focus-visible {
-  outline: 2px solid #34f5a4;
+  outline: 2px solid #ff9a3c;
   outline-offset: 3px;
 }
 
@@ -358,10 +358,10 @@
   width: 0.72rem;
   height: 0.72rem;
   border: 2px solid #fff8e8;
-  background: #34f5a4;
+  background: #ff9a3c;
   box-shadow:
-    0 0 0 0.28rem rgba(52, 245, 164, 0.14),
-    0 0 1.1rem rgba(52, 245, 164, 0.82);
+    0 0 0 0.28rem rgba(255, 154, 60, 0.14),
+    0 0 1.1rem rgba(255, 154, 60, 0.82);
 }
 
 .global-prayer-marker-origin::after {
@@ -413,7 +413,7 @@
 }
 
 .global-prayer-page .maplibregl-ctrl-group button:focus-visible {
-  outline: 2px solid #34f5a4;
+  outline: 2px solid #ff9a3c;
   outline-offset: -2px;
 }
 

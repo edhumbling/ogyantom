@@ -4,4 +4,4 @@ Before changing interface code, check accessibility, keyboard support, visible f
 
 Prefer native semantics (`button`, `a`/`Link`, `label`, headings) before ARIA. Icon-only controls need accessible names. Interactive states must increase contrast. Avoid `transition: all`, disabled browser zoom, paste blocking, unlabeled form controls, unwanted scrollbars, and dead-end screens.
 
-Keep the existing Ogya Ntom visual language unless the user asks for a new direction.
+Fire Remnant Clan (FRC) visual language: burgundy, gold, cream and flame orange, from the final FRC emblem. Slogan: Preserved by Grace, Ignited by Fire, United in Purpose.

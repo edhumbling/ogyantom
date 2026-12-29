@@ -53,9 +53,9 @@ export default async function PhilanthropyUpdatePage({ params }: PhilanthropyUpd
 
   if (!update) {
     return (
-      <main className="bg-[#e6ebe7] px-5 pb-20 pt-36 text-[#07120d] sm:px-8 lg:px-10 lg:pt-48">
+      <main className="bg-[#e6ebe7] px-5 pb-20 pt-36 text-[#12070d] sm:px-8 lg:px-10 lg:pt-48">
         <div className="glass-panel mx-auto max-w-4xl p-8">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0d3a27]">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#3a0d27]">
             Philanthropy
           </p>
           <h1 className="font-display mt-5 text-5xl font-light leading-none tracking-tighter">
@@ -63,7 +63,7 @@ export default async function PhilanthropyUpdatePage({ params }: PhilanthropyUpd
           </h1>
           <Link
             href="/philanthropy"
-            className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#0d3a27]"
+            className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#3a0d27]"
           >
             <ArrowLeft size={18} weight="bold" />
             Back to philanthropy
@@ -143,21 +143,21 @@ export default async function PhilanthropyUpdatePage({ params }: PhilanthropyUpd
             </div>
 
             <aside className="sanity-detail-aside">
-              <h2 className="text-sm font-bold uppercase tracking-[0.18em] text-[#0d3a27]">
+              <h2 className="text-sm font-bold uppercase tracking-[0.18em] text-[#3a0d27]">
                 Update details
               </h2>
-              <div className="mt-5 grid gap-3 text-sm leading-6 text-[#31473d]">
+              <div className="mt-5 grid gap-3 text-sm leading-6 text-[#47313d]">
                 <p className="flex gap-2 border-b border-[var(--line)] pb-3">
-                  <MapPin size={18} weight="bold" className="mt-1 shrink-0 text-[#0d3a27]" />
+                  <MapPin size={18} weight="bold" className="mt-1 shrink-0 text-[#3a0d27]" />
                   <span>{update.location || "Location not specified"}</span>
                 </p>
                 <p className="border-b border-[var(--line)] pb-3">
-                  <strong className="block text-[#07120d]">Donation value</strong>
+                  <strong className="block text-[#12070d]">Donation value</strong>
                   {update.donationValue || "Donation details not specified"}
                 </p>
                 {update.impact ? (
                   <p>
-                    <strong className="block text-[#07120d]">Impact</strong>
+                    <strong className="block text-[#12070d]">Impact</strong>
                     {update.impact}
                   </p>
                 ) : null}

@@ -93,7 +93,7 @@ export default function ContactPage() {
       <section className="px-5 pb-20 pt-16 lg:pb-32 lg:pt-20 sm:px-8 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 max-w-3xl">
-            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#0d3a27]">
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#3a0d27]">
               Online prayer channels
             </p>
             <h2 className="font-display tracking-tighter mt-3 text-5xl font-light leading-none sm:text-6xl">

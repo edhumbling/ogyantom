@@ -45,9 +45,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   if (!post) {
     return (
-      <main className="bg-[#e6ebe7] px-5 pt-36 pb-20 text-[#07120d] sm:px-8 lg:px-10 lg:pt-48">
+      <main className="bg-[#e6ebe7] px-5 pt-36 pb-20 text-[#12070d] sm:px-8 lg:px-10 lg:pt-48">
         <div className="glass-panel mx-auto max-w-4xl rounded-[2.25rem] p-8">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0d3a27]">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#3a0d27]">
             Blog
           </p>
           <h1 className="font-display mt-5 text-5xl font-light leading-none tracking-tighter">
@@ -55,7 +55,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </h1>
           <Link
             href="/blog"
-            className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#0d3a27]"
+            className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#3a0d27]"
           >
             <ArrowLeft size={18} weight="bold" />
             Back to blog

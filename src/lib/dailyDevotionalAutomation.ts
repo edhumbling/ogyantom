@@ -283,7 +283,7 @@ function buildPrompt(date: string, context: DailyDevotionalUniquenessContext) {
     {
       role: "system",
       content:
-        "You generate original Christian daily devotionals for Ogya Ntom Prayer Army. Write in a warm, Scripture-centered, pastoral voice. Do not imitate any living author exactly. Every devotional must be materially unique from previous Daily Fire entries. Return only valid JSON.",
+        "You generate original Christian daily devotionals for Fire Remnant Clan. Write in a warm, Scripture-centered, pastoral voice. Do not imitate any living author exactly. Every devotional must be materially unique from previous Daily Fire entries. Return only valid JSON.",
     },
     {
       role: "user",

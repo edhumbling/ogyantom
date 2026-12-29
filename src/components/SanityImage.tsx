@@ -25,15 +25,15 @@ export function SanityImage({
     return (
       <div
         className={
-          "relative flex h-full min-h-[18rem] items-center justify-center overflow-hidden bg-[radial-gradient(circle_at_20%_10%,rgba(207,180,95,0.28),transparent_34%),linear-gradient(135deg,#07120d,#030604)] p-6 " +
+          "relative flex h-full min-h-[18rem] items-center justify-center overflow-hidden bg-[radial-gradient(circle_at_20%_10%,rgba(207,180,95,0.28),transparent_34%),linear-gradient(135deg,#12070d,#030604)] p-6 " +
           (className ?? "")
         }
       >
         <Image
-          src="/brand/ogya-ntom-prayer-logo.png"
+          src="/brand/fire-remnant-clan-logo.png"
           alt={`${altFallback} cover`}
           width={420}
-          height={291}
+          height={420}
           className="h-auto w-2/3 max-w-[16rem] object-contain drop-shadow-[0_18px_34px_rgba(0,0,0,0.32)]"
         />
       </div>

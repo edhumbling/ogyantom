@@ -1,6 +1,6 @@
-# Ogya Ntom Prayer Army
+# Fire Remnant Clan
 
-Responsive Next.js website for Ogya Ntom Prayer Army, an online ministry and community of prayer warriors led by Chief Prayer Warrior Watchman Opanin.
+Responsive Next.js website for Fire Remnant Clan (FRC), an online prayer ministry led by Watchman Opanin Thomas. Preserved by Grace \u2022 Ignited by Fire \u2022 United in Purpose.
 
 ## Stack
 
@@ -26,7 +26,7 @@ Use local `.env.local` files for anything environment-specific and keep producti
 
 ```bash
 cp .env.example .env.local
-cp studio-ogya-ntom-prayer-army/.env.example studio-ogya-ntom-prayer-army/.env.local
+cp studio-fire-remnant-clan/.env.example studio-fire-remnant-clan/.env.local
 ```
 
 For Vercel-managed local env sync:

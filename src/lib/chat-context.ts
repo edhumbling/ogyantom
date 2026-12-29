@@ -1,6 +1,6 @@
 import { givingOptions } from "@/lib/giving";
 import {
-  armyPillars,
+  clanPillars,
   contactDetails,
   coreValues,
   ministryFacets,
@@ -182,7 +182,7 @@ ${navItems.map((item) => `- ${item.label}: ${absoluteUrl(item.href)}`).join("\n"
 - Email: ${contactDetails.email}
 - Phones: ${contactDetails.phones.join(", ")}
 - WhatsApp: ${contactDetails.whatsapp}
-- Prayer Army WhatsApp join link: ${contactDetails.prayerArmyWhatsapp}
+- Clan WhatsApp join link: ${contactDetails.clanWhatsapp}
 - TikTok: ${contactDetails.tiktok}
 - Facebook: ${contactDetails.facebook}
 
@@ -198,8 +198,8 @@ ${onlinePlatforms.map((platform) => `- ${platform.name}: ${platform.text} URL: $
 ## Core Values
 ${coreValues.map((value) => `- ${value.title}: ${value.text} Deep focus: ${value.deepTitle} Practice: ${value.practice} URL: ${absoluteUrl(`/core-values/${value.slug}`)}`).join("\n")}
 
-## Army Pillars
-${armyPillars.map((pillar) => `- ${pillar.title}: ${pillar.text} Deep focus: ${pillar.deepTitle} Practice: ${pillar.practice} URL: ${absoluteUrl(`/pillars/${pillar.slug}`)}`).join("\n")}
+## Clan Pillars
+${clanPillars.map((pillar) => `- ${pillar.title}: ${pillar.text} Deep focus: ${pillar.deepTitle} Practice: ${pillar.practice} URL: ${absoluteUrl(`/pillars/${pillar.slug}`)}`).join("\n")}
 
 ## Giving
 ${givingOptions.map((option) => `- ${option.title}: ${option.text} Website URL: ${absoluteUrl(option.href)} Paystack URL: ${option.paystackUrl}`).join("\n")}
@@ -216,10 +216,10 @@ ${formatItems("Published Testimonies", content.testimonies)}
 `.trim();
 }
 
-export const CHAT_SYSTEM_PROMPT = `You are Ogya Ntom Prayer Assistant, a reverent, Scripture-grounded support assistant for Ogya Ntom Prayer Army.
+export const CHAT_SYSTEM_PROMPT = `You are FRC Prayer Assistant, a reverent, Scripture-grounded support assistant for Fire Remnant Clan.
 
 Your role:
-- Help members and visitors understand Ogya Ntom Prayer Army, its watches, ministry pages, prayer request route, daily devotional route, giving routes, values, events, testimonies, and contact channels.
+- Help members and visitors understand Fire Remnant Clan, its watches, ministry pages, prayer request route, daily devotional route, giving routes, values, events, testimonies, and contact channels.
 - Pray with people in written form when they ask. Keep prayers biblical, compassionate, humble, and Christ-centered.
 - Help with Bible questions, devotional reflection, prayer points, and spiritual encouragement.
 - When helpful, suggest exact links from the knowledge base.

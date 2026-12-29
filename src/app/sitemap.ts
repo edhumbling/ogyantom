@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { sanityFetch } from "@/sanity/client";
-import { coreValues, armyPillars } from "@/lib/site";
+import { coreValues, clanPillars } from "@/lib/site";
 import { givingOptions } from "@/lib/giving";
 import { seededDailyDevotionals } from "@/lib/dailyDevotionalSeed";
 import { SITE_URL, absoluteUrl } from "@/lib/seo";
@@ -71,7 +71,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     route("/", 1, "weekly"),
-    route("/prayer-army", 0.92, "weekly"),
+    route("/clan", 0.92, "weekly"),
     route("/global-prayer-coverage", 0.88, "weekly"),
     route("/prayer-request", 0.9, "monthly"),
     route("/support", 0.86, "monthly"),
@@ -89,7 +89,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     route("/privacy", 0.44, "yearly"),
     route("/terms", 0.44, "yearly"),
     ...coreValues.map((value) => route(`/core-values/${value.slug}`, 0.68, "monthly")),
-    ...armyPillars.map((pillar) => route(`/pillars/${pillar.slug}`, 0.68, "monthly")),
+    ...clanPillars.map((pillar) => route(`/pillars/${pillar.slug}`, 0.68, "monthly")),
     ...content.posts.map((post) =>
       datedRoute(`/blog/${post.slug}`, post.publishedAt, 0.7, "monthly"),
     ),

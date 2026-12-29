@@ -3,21 +3,21 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ShieldCheck } from "@phosphor-icons/react/dist/ssr";
-import { armyPillars, getArmyPillarBySlug, opaninFullName } from "@/lib/site";
+import { clanPillars, getClanPillarBySlug, opaninFullName } from "@/lib/site";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
 };
 
 export function generateStaticParams() {
-  return armyPillars.map((pillar) => ({ slug: pillar.slug }));
+  return clanPillars.map((pillar) => ({ slug: pillar.slug }));
 }
 
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  const pillar = getArmyPillarBySlug(slug);
+  const pillar = getClanPillarBySlug(slug);
 
   if (!pillar) {
     return {
@@ -27,13 +27,13 @@ export async function generateMetadata({
 
   return {
     title: `${pillar.title} | Pillars`,
-    description: pillar.armyResonance,
+    description: pillar.clanResonance,
   };
 }
 
 export default async function PillarPage({ params }: PageProps) {
   const { slug } = await params;
-  const pillar = getArmyPillarBySlug(slug);
+  const pillar = getClanPillarBySlug(slug);
 
   if (!pillar) {
     notFound();
@@ -54,7 +54,7 @@ export default async function PillarPage({ params }: PageProps) {
         </div>
         <div className="testimony-hero-inner">
           <div className="testimony-hero-copy">
-            <p className="testimony-kicker">Prayer Army Pillar</p>
+            <p className="testimony-kicker">Clan Pillar</p>
             <h1>{pillar.deepTitle}</h1>
             <p className="mobile-flow-long">{pillar.text}</p>
             <p className="mobile-flow-summary">{pillar.title}: {pillar.text}</p>
@@ -74,7 +74,7 @@ export default async function PillarPage({ params }: PageProps) {
             <div className="ministry-card-icon" aria-hidden="true">
               <ShieldCheck size={32} weight="bold" />
             </div>
-            <p className="mt-8 text-sm font-bold uppercase tracking-[0.25em] text-[#0d3a27]">
+            <p className="mt-8 text-sm font-bold uppercase tracking-[0.25em] text-[#3a0d27]">
               Pillar
             </p>
             <h2 className="mt-5 text-4xl font-bold">{pillar.title}</h2>
@@ -83,9 +83,9 @@ export default async function PillarPage({ params }: PageProps) {
 
           <article className="mobile-focus-resonance ministry-principle-card ministry-principle-card-dark p-8 text-white">
             <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#cfb45f]">
-              Resonance With the Army
+              Resonance With the Clan
             </p>
-            <p className="mobile-flow-long mt-5 text-xl leading-9">{pillar.armyResonance}</p>
+            <p className="mobile-flow-long mt-5 text-xl leading-9">{pillar.clanResonance}</p>
 
             <div className="mt-8 grid gap-3">
               {pillar.principles.map((principle) => (
@@ -102,7 +102,7 @@ export default async function PillarPage({ params }: PageProps) {
         <div className="ministry-community-cta-shell mx-auto max-w-7xl">
           <div>
             <p className="ministry-community-kicker">How It Works</p>
-            <h2 className="font-display">How this pillar carries the army.</h2>
+            <h2 className="font-display">How this pillar carries the clan.</h2>
             <p className="mobile-flow-long">{pillar.practice}</p>
           </div>
           <Link

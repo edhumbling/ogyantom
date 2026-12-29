@@ -32,7 +32,7 @@ export async function generateMetadata({
 
   return {
     title: `${value.title} | Core Values`,
-    description: value.armyResonance,
+    description: value.clanResonance,
   };
 }
 
@@ -68,8 +68,8 @@ export default async function CoreValuePage({ params }: PageProps) {
             <p className={styles.heroLede}>{value.text}</p>
             <p className={styles.scriptureLine}>{value.scripture}</p>
             <div className={styles.actions} aria-label="Core value navigation">
-              <Link href="/prayer-army" className={styles.primaryAction}>
-                <span>Enter Prayer Army</span>
+              <Link href="/clan" className={styles.primaryAction}>
+                <span>Enter the Clan</span>
                 <ArrowRight size={18} weight="bold" aria-hidden="true" />
               </Link>
               <Link href="/ministry" className={styles.secondaryAction}>
@@ -106,11 +106,11 @@ export default async function CoreValuePage({ params }: PageProps) {
             className={styles.resonanceCard}
             aria-labelledby="core-value-resonance-title"
           >
-            <p className={styles.sectionKicker}>Resonance With the Army</p>
+            <p className={styles.sectionKicker}>Resonance With the Clan</p>
             <h2 id="core-value-resonance-title">
               The conviction behind this value.
             </h2>
-            <p className={styles.resonanceCopy}>{value.armyResonance}</p>
+            <p className={styles.resonanceCopy}>{value.clanResonance}</p>
 
             <ul
               className={styles.principleList}
@@ -133,18 +133,18 @@ export default async function CoreValuePage({ params }: PageProps) {
       >
         <div className={styles.practiceShell}>
           <div>
-            <p className={styles.sectionKicker}>Army Practice</p>
+            <p className={styles.sectionKicker}>Clan Practice</p>
             <h2 id="core-value-practice-title">
-              How this value lives in the army.
+              How this value lives in the clan.
             </h2>
             <p>{value.practice}</p>
           </div>
           <div className={styles.practiceActions}>
             <Link
-              href="/prayer-army"
+              href="/clan"
               className={`${styles.primaryAction} ${styles.primaryActionDark}`}
             >
-              <span>Prayer Army</span>
+              <span>The Clan</span>
               <ArrowRight size={18} weight="bold" aria-hidden="true" />
             </Link>
             <Link href="/ministry" className={styles.secondaryAction}>

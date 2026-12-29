@@ -90,7 +90,7 @@ export const metadata: Metadata = {
     "apple-mobile-web-app-title": SITE_NAME,
     "application-name": SITE_NAME,
     "msapplication-TileImage": SITE_LOGO_PATH,
-    "msapplication-TileColor": "#052616",
+    "msapplication-TileColor": "#260516",
   },
 };
 

@@ -10,6 +10,20 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/prayer-army",
+        destination: "/clan",
+        permanent: true,
+      },
+      {
+        source: "/prayer-watch",
+        destination: "/clan",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

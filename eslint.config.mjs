@@ -11,9 +11,9 @@ const eslintConfig = defineConfig([
     ".next/**",
     "out/**",
     "build/**",
-    "studio-ogya-ntom-prayer-army/.sanity/**",
-    "studio-ogya-ntom-prayer-army/dist/**",
-    "studio-ogya-ntom-prayer-army/node_modules/**",
+    "studio-fire-remnant-clan/.sanity/**",
+    "studio-fire-remnant-clan/dist/**",
+    "studio-fire-remnant-clan/node_modules/**",
     "next-env.d.ts",
   ]),
 ]);

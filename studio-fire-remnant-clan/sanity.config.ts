@@ -7,8 +7,8 @@ const projectId = process.env.SANITY_STUDIO_PROJECT_ID || "9nov35lb";
 const dataset = process.env.SANITY_STUDIO_DATASET || "production";
 
 export default defineConfig({
-  name: "ogyaNtomPrayerArmy",
-  title: "Ogya Ntom Prayer Army Studio",
+  name: "fireRemnantClan",
+  title: "Fire Remnant Clan Studio",
   projectId,
   dataset,
   plugins: [structureTool(), visionTool()],

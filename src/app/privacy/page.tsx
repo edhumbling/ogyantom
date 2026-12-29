@@ -17,7 +17,7 @@ import { SITE_NAME } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for Ogya Ntom Prayer Army, covering prayer requests, testimonies, giving, ministry communication, safeguarding, and Ghana data protection alignment.",
+    "Privacy Policy for Fire Remnant Clan, covering prayer requests, testimonies, giving, ministry communication, safeguarding, and Ghana data protection alignment.",
   alternates: {
     canonical: "/privacy",
   },
@@ -36,7 +36,7 @@ const privacyHighlights = [
   },
   {
     title: "The ministry does not sell personal data.",
-    text: "Ogya Ntom Prayer Army does not sell prayer requests, donor information, testimony information, contact details, or community records. Any third-party processing is limited to operating the website, communication channels, security, payment handling, analytics, hosting, and lawful administration.",
+    text: "Fire Remnant Clan does not sell prayer requests, donor information, testimony information, contact details, or community records. Any third-party processing is limited to operating the website, communication channels, security, payment handling, analytics, hosting, and lawful administration.",
     icon: LockKey,
   },
 ];
@@ -55,7 +55,7 @@ const dataCategories = [
 const lawfulPurposes = [
   {
     title: "Prayer, intercession, and pastoral care",
-    text: "We process prayer requests so the prayer army can receive, triage, pray over, follow up, and where appropriate refer the person to responsible pastoral, emergency, family, professional, or community support. Where a request contains sensitive information, we restrict access and use the information only for the purpose for which it was entrusted.",
+    text: "We process prayer requests so the clan can receive, triage, pray over, follow up, and where appropriate refer the person to responsible pastoral, emergency, family, professional, or community support. Where a request contains sensitive information, we restrict access and use the information only for the purpose for which it was entrusted.",
   },
   {
     title: "Community formation and communication",
@@ -136,7 +136,7 @@ export default function PrivacyPage() {
           <h1>Strict care for prayer, testimony, giving, and community data.</h1>
           <p>
             This policy explains how {SITE_NAME}, an online prayer ministry and
-            remnant prayer army led by Chief Prayer Warrior {opaninFullName},
+            remnant clan led by Chief Prayer Warrior {opaninFullName},
             collects, uses, protects, shares, and retains personal information
             across prayer requests, testimonies, online watches, ministry
             communication, giving, support, and pastoral follow-up.
@@ -279,7 +279,7 @@ export default function PrivacyPage() {
 
               <h2>6. Confidentiality And Internal Access</h2>
               <p>
-                The prayer army is built around discipline, not casual
+                The clan is built around discipline, not casual
                 exposure. Prayer requests should not be treated as social
                 content. Ministry workers, administrators, volunteers, and
                 prayer leaders are expected to keep requests confidential, avoid
@@ -437,7 +437,7 @@ export default function PrivacyPage() {
                   Every form, prayer room, testimony, gift, message, and
                   ministry record must be handled in a way that respects God,
                   the person, the family, the vulnerable, the law, and the trust
-                  placed in the prayer army.
+                  placed in the clan.
                 </p>
               </div>
               <UserCircleCheck size={32} weight="bold" aria-hidden="true" />

@@ -12,7 +12,7 @@ import type { Event } from "@/sanity/types";
 export const metadata = {
   title: "Upcoming Events",
   description:
-    "Upcoming online prayer gatherings, vigils, and ministry events from Ogya Ntom Prayer Army.",
+    "Upcoming online prayer gatherings, vigils, and ministry events from Fire Remnant Clan.",
 };
 
 export const revalidate = 60;
@@ -73,7 +73,7 @@ export default async function EventsPage({ searchParams }: EventsPageProps) {
         <div className="testimony-hero-inner">
           <div className="testimony-hero-copy">
             <p className="testimony-kicker">Upcoming Events</p>
-            <h1>Online watches for the prayer army.</h1>
+            <h1>Online watches for the clan.</h1>
             <p>
               Vigils, special prayer meetings, online gatherings, and ministry
               moments for the prayer family.
@@ -86,11 +86,11 @@ export default async function EventsPage({ searchParams }: EventsPageProps) {
         <div className="mx-auto max-w-7xl">
           {events.length === 0 ? (
             <div className="glass-panel p-8 lg:p-12">
-              <CalendarBlank size={42} weight="bold" className="text-[#0d3a27]" />
+              <CalendarBlank size={42} weight="bold" className="text-[#3a0d27]" />
               <h2 className="font-display mt-8 text-5xl font-light leading-none tracking-tighter">
                 New events will be announced soon.
               </h2>
-              <p className="mt-5 max-w-2xl text-lg leading-8 text-[#53635a]">
+              <p className="mt-5 max-w-2xl text-lg leading-8 text-[#63535a]">
                 Upcoming vigils, prayer meetings, and online gatherings will be
                 shared here as dates are confirmed.
               </p>

@@ -12,7 +12,7 @@ import type { Post } from "@/sanity/types";
 export const metadata = {
   title: "Blog",
   description:
-    "Prayer teachings, devotionals, and ministry notes from Ogya Ntom Prayer Army.",
+    "Prayer teachings, devotionals, and ministry notes from Fire Remnant Clan.",
 };
 
 export const revalidate = 60;

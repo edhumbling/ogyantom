@@ -1,8 +1,8 @@
 .page {
   overflow-x: clip;
   background:
-    linear-gradient(180deg, #07120d 0%, #07120d 28rem, #f4f1eb 28rem, #eee8dc 100%);
-  color: #10251d;
+    linear-gradient(180deg, #12070d 0%, #12070d 28rem, #f4f1eb 28rem, #eee8dc 100%);
+  color: #25101d;
 }
 
 .hero {
@@ -13,7 +13,7 @@
   background:
     radial-gradient(34rem 24rem at 76% 10%, rgba(109, 18, 55, 0.42), transparent 68%),
     radial-gradient(28rem 20rem at 8% 16%, rgba(207, 180, 95, 0.2), transparent 70%),
-    linear-gradient(140deg, #030604 0%, #07120d 56%, #170710 100%);
+    linear-gradient(140deg, #030604 0%, #12070d 56%, #170710 100%);
 }
 
 .heroMedia {
@@ -66,7 +66,7 @@
   min-height: 2rem;
   align-items: center;
   border: 1px solid rgba(207, 180, 95, 0.48);
-  background: rgba(7, 18, 13, 0.48);
+  background: rgba(18, 7, 13, 0.48);
   padding: 0 0.7rem;
   color: #f5dfa0;
   font-size: 0.7rem;
@@ -152,7 +152,7 @@
 .primaryAction {
   border-color: rgba(245, 223, 160, 0.72);
   background: #cfb45f;
-  color: #07120d;
+  color: #12070d;
   box-shadow: 0 18px 44px rgba(207, 180, 95, 0.2);
 }
 
@@ -165,9 +165,9 @@
 }
 
 .secondaryAction {
-  border-color: rgba(16, 37, 29, 0.26);
+  border-color: rgba(37, 16, 29, 0.26);
   background: rgba(255, 253, 248, 0.82);
-  color: #10251d;
+  color: #25101d;
 }
 
 .hero .secondaryAction {
@@ -224,7 +224,7 @@
   position: relative;
   min-width: 0;
   overflow: hidden;
-  border: 1px solid rgba(16, 37, 29, 0.13);
+  border: 1px solid rgba(37, 16, 29, 0.13);
   clip-path: polygon(0 0, calc(100% - 1.4rem) 0, 100% 1.4rem, 100% 100%, 1rem 100%, 0 calc(100% - 1rem));
 }
 
@@ -262,14 +262,14 @@
     radial-gradient(18rem 12rem at 12% 0%, rgba(207, 180, 95, 0.22), transparent 68%),
     linear-gradient(150deg, rgba(255, 253, 248, 0.96), rgba(235, 228, 214, 0.94));
   padding: clamp(1.25rem, 3vw, 2rem);
-  box-shadow: 0 18px 46px rgba(14, 34, 25, 0.08);
+  box-shadow: 0 18px 46px rgba(34, 14, 25, 0.08);
 }
 
 .resonanceCard {
   background:
     radial-gradient(26rem 18rem at 14% 0%, rgba(207, 180, 95, 0.18), transparent 64%),
     radial-gradient(24rem 18rem at 100% 10%, rgba(109, 18, 55, 0.3), transparent 66%),
-    linear-gradient(145deg, #07120d 0%, #0d3a27 100%);
+    linear-gradient(145deg, #12070d 0%, #3a0d27 100%);
   padding: clamp(1.25rem, 3vw, 2.25rem);
   color: #fff8e8;
   box-shadow: 0 24px 64px rgba(3, 6, 4, 0.24);
@@ -289,17 +289,17 @@
 .whyCard .sectionKicker {
   margin-top: 2.2rem;
   background: rgba(109, 18, 55, 0.06);
-  color: #0d3a27;
+  color: #3a0d27;
 }
 
 .resonanceCard .sectionKicker,
 .practiceShell .sectionKicker {
-  background: rgba(7, 18, 13, 0.38);
+  background: rgba(18, 7, 13, 0.38);
 }
 
 .whyCard h2 {
   margin-top: 1rem;
-  color: #10251d;
+  color: #25101d;
   font-size: clamp(2.6rem, 5.5vw, 5rem);
   line-height: 0.9;
 }
@@ -322,7 +322,7 @@
 }
 
 .cardCopy {
-  color: #506157;
+  color: #615057;
   font-weight: 700;
 }
 
@@ -378,10 +378,10 @@
   margin: 0 auto;
   background:
     radial-gradient(34rem 22rem at 82% 0%, rgba(207, 180, 95, 0.19), transparent 66%),
-    linear-gradient(135deg, #10251d 0%, #07120d 58%, #280716 100%);
+    linear-gradient(135deg, #25101d 0%, #12070d 58%, #280716 100%);
   padding: clamp(1.25rem, 4vw, 2.4rem);
   color: #fff8e8;
-  box-shadow: 0 26px 70px rgba(14, 34, 25, 0.18);
+  box-shadow: 0 26px 70px rgba(34, 14, 25, 0.18);
 }
 
 .practiceActions {
@@ -430,7 +430,7 @@
 @media (max-width: 639px) {
   .page {
     background:
-      linear-gradient(180deg, #07120d 0%, #07120d 24rem, #f4f1eb 24rem, #eee8dc 100%);
+      linear-gradient(180deg, #12070d 0%, #12070d 24rem, #f4f1eb 24rem, #eee8dc 100%);
   }
 
   .hero {

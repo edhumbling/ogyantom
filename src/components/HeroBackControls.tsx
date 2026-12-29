@@ -6,7 +6,7 @@ import { ArrowLeft } from "@phosphor-icons/react";
 import { usePathname } from "next/navigation";
 
 const heroSelector = ".home-hero, .testimony-hero, .prayer-command";
-const scrollStoragePrefix = "ogya-scroll:";
+const scrollStoragePrefix = "frc-scroll:";
 
 function scrollKey(pathname: string) {
   if (typeof window === "undefined") {

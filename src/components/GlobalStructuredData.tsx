@@ -49,7 +49,7 @@ export function GlobalStructuredData() {
           {
             "@id": `${SITE_URL}/#logo`,
           },
-          absoluteUrl("/brand/ogya-ntom-prayer-logo.png"),
+          absoluteUrl("/brand/fire-remnant-clan-logo.png"),
         ],
         founder: {
           "@type": "Person",
@@ -97,7 +97,7 @@ export function GlobalStructuredData() {
           position: index + 1,
           name: watch.title,
           description: `${watch.kicker}. ${watch.text}`,
-          url: absoluteUrl("/prayer-army"),
+          url: absoluteUrl("/clan"),
         })),
       },
     ],

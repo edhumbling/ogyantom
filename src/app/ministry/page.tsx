@@ -7,7 +7,7 @@ import {
   UsersThree,
 } from "@phosphor-icons/react/dist/ssr";
 import {
-  armyPillars,
+  clanPillars,
   contactDetails,
   coreValues,
   missionStatement,
@@ -39,7 +39,7 @@ export default function MinistryPage() {
             <p className="testimony-kicker">Ministry</p>
             <h1>Formation under watchful covering.</h1>
             <p>
-              {ministryType}. Ogya Ntom Prayer Army is shaped around discipline,
+              {ministryType}. Fire Remnant Clan is shaped around discipline,
               care, testimony, spiritual growth, and clear leadership.
             </p>
           </div>
@@ -48,7 +48,7 @@ export default function MinistryPage() {
 
       <section className="ministry-depth-section ministry-arch-section ministry-arch-section-dark section-rule px-5 text-white sm:px-8 lg:px-10">
         <div className="ministry-watchman-arch mx-auto max-w-7xl">
-          <div className="ministry-media-card ministry-portrait-slab relative min-h-[420px] overflow-hidden bg-[#07120d]">
+          <div className="ministry-media-card ministry-portrait-slab relative min-h-[420px] overflow-hidden bg-[#12070d]">
             <Image
               src="/brand/watchman-opanin-thomas.png"
               alt={opaninFullName}
@@ -56,7 +56,7 @@ export default function MinistryPage() {
               sizes="(min-width: 1024px) 520px, 100vw"
               className="ministry-media-card-image object-cover object-top"
             />
-            <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent,rgba(6,16,12,0.82))]" />
+            <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent,rgba(16, 6, 12,0.82))]" />
           </div>
           <div className="ministry-watchman-copy">
             <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#cfb45f]">
@@ -75,7 +75,7 @@ export default function MinistryPage() {
       <section className="ministry-card-section ministry-arch-section ministry-arch-section-light section-rule px-5 sm:px-8 lg:px-10">
         <div className="ministry-manifesto-arch mx-auto max-w-7xl">
           <div className="ministry-statement-card ministry-statement-card-light ministry-arch-panel ministry-vision-panel p-8">
-            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#0d3a27]">
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#3a0d27]">
               Vision
             </p>
             <h2 className="font-display mt-5 text-4xl font-light leading-none tracking-tighter sm:text-5xl">
@@ -99,7 +99,7 @@ export default function MinistryPage() {
           className="ministry-pillar-rail"
           shellClassName="mx-auto max-w-7xl"
         >
-          {armyPillars.map((pillar, index) => {
+          {clanPillars.map((pillar, index) => {
             const Icon = pillarIcons[index] ?? ShieldCheck;
             return (
               <Link
@@ -134,7 +134,7 @@ export default function MinistryPage() {
       <section className="ministry-card-section ministry-arch-section ministry-arch-section-light section-rule px-5 sm:px-8 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <div className="ministry-section-head mb-10 max-w-3xl">
-            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#0d3a27]">
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#3a0d27]">
               Core Values
             </p>
             <h2 className="font-display tracking-tighter mt-3 text-5xl font-light leading-none sm:text-6xl">
@@ -155,7 +155,7 @@ export default function MinistryPage() {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <h3 className="text-xl font-bold">{value.title}</h3>
-                <p className="mt-5 text-base leading-7 text-[#53635a]">
+                <p className="mt-5 text-base leading-7 text-[#63535a]">
                   {value.text}
                 </p>
                 <span className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#6d1237]">
@@ -173,7 +173,7 @@ export default function MinistryPage() {
           <div>
             <p className="ministry-community-kicker">Prayer Community</p>
             <h2 className="font-display">
-              Stand with the prayer army.
+              Stand with the clan.
             </h2>
             <p>
               Join the prayer community on WhatsApp and stay connected to the
@@ -182,7 +182,7 @@ export default function MinistryPage() {
           </div>
 
           <Link
-            href={contactDetails.prayerArmyWhatsapp}
+            href={contactDetails.clanWhatsapp}
             className="ministry-community-action"
             aria-label="Join the prayer community on WhatsApp"
           >

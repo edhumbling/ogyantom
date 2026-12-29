@@ -9,7 +9,7 @@ import {
   WhatsappLogo,
 } from "@phosphor-icons/react/dist/ssr";
 import { contactDetails, navItems } from "@/lib/site";
-import { ArmyMarquee } from "./ArmyMarquee";
+import { ClanMarquee } from "./ClanMarquee";
 import { CoverageGlowLabel } from "./CoverageGlowLabel";
 import { LogoMark } from "./LogoMark";
 
@@ -21,8 +21,8 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-14 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:px-10">
         <div className="lg:pr-8">
           <LogoMark />
-          <p className="mt-6 max-w-xl text-base leading-8 text-[#c7d0ca] sm:text-lg">
-            An online prayer army led by Chief Prayer Warrior Watchman Opanin
+          <p className="mt-6 max-w-xl text-base leading-8 text-[#d0c7ca] sm:text-lg">
+            An online prayer clan led by Chief Prayer Warrior Watchman Opanin
             Thomas, connecting the world through prayers with structure,
             covering, and consistency.
           </p>
@@ -63,7 +63,7 @@ export function SiteFooter() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="text-[0.95rem] text-[#d2dbd6] transition duration-[150ms] ease-out hover:text-[var(--gold)]"
+                  className="text-[0.95rem] text-[#dbd2d6] transition duration-[150ms] ease-out hover:text-[var(--gold)]"
                 >
                   {item.label}
                 </Link>
@@ -72,12 +72,12 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="text-sm font-semibold tracking-[0.01em] text-[var(--gold)]">Prayer Army</h2>
-            <div className="mt-5 grid gap-3 text-[0.95rem] text-[#d2dbd6]">
-              <Link className="transition duration-[150ms] ease-out hover:text-[var(--gold)]" href="/prayer-army">
+            <h2 className="text-sm font-semibold tracking-[0.01em] text-[var(--gold)]">The Clan</h2>
+            <div className="mt-5 grid gap-3 text-[0.95rem] text-[#dbd2d6]">
+              <Link className="transition duration-[150ms] ease-out hover:text-[var(--gold)]" href="/clan">
                 Morning Watch
               </Link>
-              <Link className="transition duration-[150ms] ease-out hover:text-[var(--gold)]" href="/prayer-army">
+              <Link className="transition duration-[150ms] ease-out hover:text-[var(--gold)]" href="/clan">
                 Evening Watch
               </Link>
               <Link className="footer-coverage-link transition duration-[150ms] ease-out hover:text-[var(--gold)]" href="/global-prayer-coverage">
@@ -103,12 +103,12 @@ export function SiteFooter() {
         </div>
       </div>
 
-      <ArmyMarquee />
+      <ClanMarquee />
 
       <div className="footer-support-arc mx-auto max-w-7xl px-5 py-7 sm:px-8 lg:px-10">
         <div className="footer-support-copy">
           <p>Give / Support</p>
-          <span>Support the prayer army through cash, digital giving, or gifts in kind.</span>
+          <span>Support the clan through cash, digital giving, or gifts in kind.</span>
         </div>
         <Link href="/support" className="footer-support-button">
           <HandHeart size={18} weight="bold" aria-hidden="true" />
@@ -117,10 +117,10 @@ export function SiteFooter() {
         </Link>
       </div>
 
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 px-5 py-6 text-center text-sm text-[#8d9a93] sm:px-8 lg:px-10">
-        <p>© {currentYear} Ogya Ntom Prayer Army</p>
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 px-5 py-6 text-center text-sm text-[#9a8d93] sm:px-8 lg:px-10">
+        <p>© {currentYear} Fire Remnant Clan</p>
         <div className="footer-utility-links">
-          <p className="text-[#a7b4ad]">Built for prayer, formation, and faithful covering.</p>
+          <p className="text-[#b4a7ad]">Built for prayer, formation, and faithful covering.</p>
           <p className="footer-made-label">
             Made with eternal love ❤️ by{" "}
             <a

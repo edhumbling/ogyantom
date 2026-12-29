@@ -38,14 +38,14 @@ const facetIcons = [
 
 const homeFaqs = [
   {
-    question: "What does Ogya Ntom Prayer Army actually do?",
+    question: "What does Fire Remnant Clan actually do?",
     answer:
-      "Ogya Ntom Prayer Army is an online ministry that gathers people for disciplined morning and evening prayer, receives prayer requests, shares testimonies, teaches prayer culture, and supports people through spiritual covering and practical compassion.",
+      "Fire Remnant Clan is an online ministry that gathers people for disciplined morning and evening prayer, receives prayer requests, shares testimonies, teaches prayer culture, and supports people through spiritual covering and practical compassion.",
   },
   {
-    question: "How do I join the prayer army?",
+    question: "How do I join the clan?",
     answer:
-      "Use the Join Prayer Army link to contact the ministry on WhatsApp. A ministry administrator can guide you into the right channel, explain the watch rhythm, and share any current group instructions.",
+      "Use the Join the Clan link to contact the ministry on WhatsApp. A ministry administrator can guide you into the right channel, explain the watch rhythm, and share any current group instructions.",
   },
   {
     question: "Are prayer requests confidential?",
@@ -83,12 +83,12 @@ export default function Home() {
         <div className="home-hero-backdrop" />
         <div className="home-hero-grid">
           <div className="home-hero-copy">
-            <p className="home-kicker">Fire here! Fire there!</p>
+            <p className="home-kicker">Preserved by Grace • Ignited by Fire • United in Purpose</p>
             <h1>
               <span className="home-title-lock">
-                Ogya <span className="home-title-fire" aria-hidden="true">🔥</span> Ntom
+                Fire <span className="home-title-fire" aria-hidden="true">🔥</span> Remnant
               </span>{" "}
-              Prayer&nbsp;Army
+              Clan
             </h1>
             <p>
               A disciplined online prayer community for morning and evening
@@ -97,10 +97,10 @@ export default function Home() {
             </p>
             <div className="home-hero-actions">
               <Link
-                href={contactDetails.prayerArmyWhatsapp}
+                href={contactDetails.clanWhatsapp}
                 className="home-primary-action"
               >
-                Join Prayer Army
+                Join the Clan
                 <ArrowRight size={18} weight="bold" />
               </Link>
               <Link href="/prayer-request" className="home-secondary-action">
@@ -209,9 +209,9 @@ export default function Home() {
       <section className="home-section home-watch-band home-reveal">
         <div className="home-section-grid">
           <div>
-            <p className="home-kicker">Prayer Army</p>
+            <p className="home-kicker">The Clan</p>
             <h2 className="home-section-title">
-              Two watches. One disciplined army.
+              Two watches. One disciplined clan.
             </h2>
             <p className="home-watch-copy">
               Monday to Saturday at 6:30am and 8:00pm.
@@ -224,7 +224,7 @@ export default function Home() {
           >
             {prayerWatches.map((watch) => (
               <Link
-                href="/prayer-army"
+                href="/clan"
                 key={watch.title}
                 className="home-watch-card"
               >
@@ -248,7 +248,7 @@ export default function Home() {
             <div>
               <p className="home-kicker home-kicker-dark">Core Values</p>
               <h2 className="home-section-title">
-                The culture behind the prayer army.
+                The culture behind the clan.
               </h2>
             </div>
           </div>
@@ -279,12 +279,12 @@ export default function Home() {
           <p className="home-kicker">Stand in agreement</p>
           <h2>Bring your request into the watch.</h2>
           <p>
-            Join the prayer army rhythm or send a request for Watchman Opanin
+            Join the clan rhythm or send a request for Watchman Opanin
             Thomas and the ministry team to cover with care.
           </p>
           <div className="home-cta-actions">
-            <Link href="/prayer-army" className="home-primary-action">
-              Prayer Army
+            <Link href="/clan" className="home-primary-action">
+              The Clan
               <ArrowRight size={18} weight="bold" />
             </Link>
             <Link href="/prayer-request" className="home-secondary-action">

@@ -177,27 +177,27 @@ export function GlobalPrayerCoverageMap() {
             return;
           }
 
-          map.addSource("ogya-coverage-routes", {
+          map.addSource("frc-coverage-routes", {
             type: "geojson",
             data: makeRouteCollection(),
           });
 
           map.addLayer({
-            id: "ogya-coverage-routes-glow",
+            id: "frc-coverage-routes-glow",
             type: "line",
-            source: "ogya-coverage-routes",
+            source: "frc-coverage-routes",
             paint: {
               "line-blur": 10,
-              "line-color": ["match", ["get", "kind"], "fivefold", "#d4af5d", "#34f5a4"],
+              "line-color": ["match", ["get", "kind"], "fivefold", "#d4af5d", "#ff9a3c"],
               "line-opacity": ["match", ["get", "kind"], "fivefold", 0.38, 0.18],
               "line-width": ["match", ["get", "kind"], "fivefold", 4.2, 2.4],
             },
           });
 
           map.addLayer({
-            id: "ogya-coverage-routes-core",
+            id: "frc-coverage-routes-core",
             type: "line",
-            source: "ogya-coverage-routes",
+            source: "frc-coverage-routes",
             paint: {
               "line-color": ["match", ["get", "kind"], "fivefold", "#fff2ba", "#cfb45f"],
               "line-dasharray": ["match", ["get", "kind"], "fivefold", ["literal", [1.8, 1.15]], ["literal", [1, 1.7]]],
@@ -206,29 +206,29 @@ export function GlobalPrayerCoverageMap() {
             },
           });
 
-          map.addSource("ogya-coverage-points", {
+          map.addSource("frc-coverage-points", {
             type: "geojson",
             data: makePointCollection(),
           });
 
           map.addLayer({
-            id: "ogya-coverage-halo",
+            id: "frc-coverage-halo",
             type: "circle",
-            source: "ogya-coverage-points",
+            source: "frc-coverage-points",
             paint: {
               "circle-blur": 0.55,
-              "circle-color": ["match", ["get", "pulse"], "origin", "#ff7a1a", "active", "#34f5a4", "#cfb45f"],
+              "circle-color": ["match", ["get", "pulse"], "origin", "#ff7a1a", "active", "#ff9a3c", "#cfb45f"],
               "circle-opacity": 0.28,
               "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 12, 4, 28],
             },
           });
 
           map.addLayer({
-            id: "ogya-coverage-core",
+            id: "frc-coverage-core",
             type: "circle",
-            source: "ogya-coverage-points",
+            source: "frc-coverage-points",
             paint: {
-              "circle-color": ["match", ["get", "pulse"], "origin", "#ff7a1a", "active", "#34f5a4", "#cfb45f"],
+              "circle-color": ["match", ["get", "pulse"], "origin", "#ff7a1a", "active", "#ff9a3c", "#cfb45f"],
               "circle-opacity": 0.95,
               "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 4.5, 4, 9],
               "circle-stroke-color": "#fff8e8",
@@ -238,9 +238,9 @@ export function GlobalPrayerCoverageMap() {
           });
 
           map.addLayer({
-            id: "ogya-coverage-labels",
+            id: "frc-coverage-labels",
             type: "symbol",
-            source: "ogya-coverage-points",
+            source: "frc-coverage-points",
             layout: {
               "text-allow-overlap": false,
               "text-anchor": "top",
@@ -330,7 +330,7 @@ export function GlobalPrayerCoverageMap() {
           ref={mapNodeRef}
           className="global-prayer-map"
           role="application"
-          aria-label="Interactive OpenFreeMap world map with Ogya Ntom Prayer Army coverage pings"
+          aria-label="Interactive OpenFreeMap world map with Fire Remnant Clan coverage pings"
         />
         <div className="global-prayer-vignette" aria-hidden="true" />
         <div className="global-prayer-fivefold" aria-hidden="true" />
@@ -392,7 +392,7 @@ export function GlobalPrayerCoverageMap() {
             </li>
           ))}
         </ul>
-        <p>More incoming as the army extends.</p>
+        <p>More incoming as the clan extends.</p>
       </section>
     </main>
   );

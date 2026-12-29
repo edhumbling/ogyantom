@@ -16,12 +16,12 @@ export function LogoMark({
     <Link href="/" className="flex min-w-0 max-w-full items-center gap-2 sm:gap-3">
       <span className={"flex shrink-0 items-center justify-center " + (compact ? "h-8 w-8" : "h-9 w-9 sm:h-12 sm:w-12")}>
         <Image
-          src="/brand/ogya-ntom-prayer-logo.png"
-          alt="Ogya Ntom Prayer Army logo"
-          width={64}
-          height={44}
+          src="/brand/fire-remnant-clan-logo.png"
+          alt="Fire Remnant Clan logo"
+          width={96}
+          height={96}
           priority
-          className={"w-auto object-contain " + (compact ? "h-5" : "h-6 sm:h-8")}
+          className={"object-contain " + (compact ? "h-8 w-8" : "h-9 w-9 sm:h-12 sm:w-12")}
         />
       </span>
       <span className="min-w-0 flex flex-col">
@@ -35,11 +35,11 @@ export function LogoMark({
                 : "text-[0.78rem] sm:text-[0.95rem] lg:text-[1.05rem]")
           }
         >
-          {shortTitle ? "Ogya Ntom" : "Ogya Ntom Prayer Army"}
+          {shortTitle ? "FRC" : "Fire Remnant Clan"}
         </span>
         {showSlogan && (
-          <span className="hidden truncate text-[0.65rem] font-bold uppercase tracking-[0.22em] text-[var(--gold)] sm:block sm:text-xs">
-            Fire here! Fire there!
+          <span className="hidden max-w-[19rem] text-[0.58rem] font-bold uppercase leading-snug tracking-[0.08em] text-[var(--gold)] lg:block">
+            Preserved by Grace • Ignited by Fire • United in Purpose
           </span>
         )}
       </span>

@@ -64,7 +64,7 @@ function ImageBlock({ value }: { value: SanityImageType }) {
 
   return (
     <figure className="rich-media">
-      <div className="relative aspect-[16/10] overflow-hidden bg-[#07120d]">
+      <div className="relative aspect-[16/10] overflow-hidden bg-[#12070d]">
         <Image
           src={imageUrl}
           alt={value.alt || value.caption || "Content image"}

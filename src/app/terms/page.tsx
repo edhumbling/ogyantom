@@ -17,7 +17,7 @@ import { SITE_NAME } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Terms of Use",
   description:
-    "Terms of Use for Ogya Ntom Prayer Army, covering prayer requests, community standards, testimonies, giving, safeguards, acceptable use, and Ghana compliance orientation.",
+    "Terms of Use for Fire Remnant Clan, covering prayer requests, community standards, testimonies, giving, safeguards, acceptable use, and Ghana compliance orientation.",
   alternates: {
     canonical: "/terms",
   },
@@ -71,7 +71,7 @@ const ministryBoundaries = [
   },
   {
     title: "No guaranteed outcome",
-    text: "The prayer army prays with expectancy and surrender to God. The ministry does not guarantee healing, marriage restoration, employment, money, court outcomes, visa outcomes, pregnancy, business success, deliverance timelines, or any specific result.",
+    text: "The clan prays with expectancy and surrender to God. The ministry does not guarantee healing, marriage restoration, employment, money, court outcomes, visa outcomes, pregnancy, business success, deliverance timelines, or any specific result.",
   },
   {
     title: "No coercive spiritual authority",
@@ -106,7 +106,7 @@ export default function TermsPage() {
           <h1>Strict ministry terms for prayer, community, testimony, and support.</h1>
           <p>
             These terms govern use of {SITE_NAME}, {ministryType} and remnant
-            prayer army led by Chief Prayer Warrior {opaninFullName}. They
+            clan led by Chief Prayer Warrior {opaninFullName}. They
             apply to the website, forms, prayer requests, testimonies,
             communication channels, online prayer watches, events, giving,
             volunteer interactions, and ministry content.
@@ -410,7 +410,7 @@ export default function TermsPage() {
                 <p>
                   Use the ministry in a way that honors God, protects people,
                   respects Ghanaian law, preserves confidentiality, and keeps
-                  the prayer army safe for those who come carrying real burdens.
+                  the clan safe for those who come carrying real burdens.
                 </p>
               </div>
               <HandHeart size={32} weight="bold" aria-hidden="true" />

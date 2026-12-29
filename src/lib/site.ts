@@ -1,6 +1,6 @@
 export const navItems = [
   { href: "/", label: "Home" },
-  { href: "/prayer-army", label: "Prayer Army" },
+  { href: "/clan", label: "The Clan" },
   { href: "/global-prayer-coverage", label: "Global Prayer Coverage" },
   { href: "/testimonies", label: "Testimonies" },
   { href: "/ministry", label: "Ministry" },
@@ -27,8 +27,8 @@ export const prayerWatches = [
 
 export const ministryFacets = [
   {
-    href: "/prayer-army",
-    title: "Prayer Army",
+    href: "/clan",
+    title: "The Clan",
     text: "Structured rhythms for prayer warriors who gather Monday to Saturday in the morning and evening.",
   },
   {
@@ -49,7 +49,7 @@ export const ministryFacets = [
   {
     href: "/blog",
     title: "Prayer Teachings",
-    text: "Written exhortations, devotionals, and ministry notes from the prayer army.",
+    text: "Written exhortations, devotionals, and ministry notes from the clan.",
   },
   {
     href: "/Daily-Devotionals",
@@ -87,8 +87,8 @@ export const contactDetails = {
   whatsapp: "https://wa.me/233247518816",
   tiktok: "https://www.tiktok.com/@opaninnie?_r=1&_t=ZS-95wZ5cjczd2",
   facebook: "https://www.facebook.com/share/1BFv2UEMJZ/",
-  prayerArmyWhatsapp:
-    "https://wa.me/233247518816?text=Hello%20Opanin%2C%20I%20am%20coming%20from%20the%20website%20to%20join%20the%20Prayer%20Army.",
+  clanWhatsapp:
+    "https://wa.me/233247518816?text=Hello%20Opanin%2C%20I%20am%20coming%20from%20the%20website%20to%20join%20Fire%20Remnant%20Clan.",
 };
 
 export const onlinePlatforms = [
@@ -106,7 +106,7 @@ export const onlinePlatforms = [
   },
   {
     name: "Google Meet",
-    text: "Live online prayer army gatherings.",
+    text: "Live online prayer clan gatherings.",
     logo: "/brand/google-meet-logo.svg",
     href: "/contact",
   },
@@ -117,62 +117,62 @@ export const coreValues = [
     slug: "biblical-foundation",
     title: "Biblical Foundation",
     text: "We anchor our prayers in the Word of God, believing that His promises are the blueprint for our petitions.",
-    deepTitle: "The Word Gives the Army Its Ground.",
-    scripture: "We pray from Scripture because the army needs truth stronger than emotion.",
-    armyResonance:
-      "Biblical foundation resonates deeply with the prayer army because it keeps zeal submitted to the voice of God. The Word guards the room from fear, confusion, and personal opinion, and it gives every prayer warrior a shared language of promise, obedience, and discernment.",
+    deepTitle: "The Word Gives the Clan Its Ground.",
+    scripture: "We pray from Scripture because the clan needs truth stronger than emotion.",
+    clanResonance:
+      "Biblical foundation resonates deeply with the clan because it keeps zeal submitted to the voice of God. The Word guards the room from fear, confusion, and personal opinion, and it gives every prayer warrior a shared language of promise, obedience, and discernment.",
     principles: [
       "Prayer begins by listening before speaking.",
       "Scripture shapes the request, the tone, and the expectation.",
       "Every testimony is measured by faithfulness to Christ.",
     ],
     practice:
-      "In the army rhythm, believers are encouraged to bring verses, promises, and biblical convictions into prayer so agreement is rooted in God’s revealed will.",
+      "In the clan rhythm, believers are encouraged to bring verses, promises, and biblical convictions into prayer so agreement is rooted in God’s revealed will.",
   },
   {
     slug: "intimacy-over-formality",
     title: "Intimacy Over Formality",
     text: "We prioritize a genuine, heart-to-heart relationship with the Father rather than just reciting rituals.",
-    deepTitle: "The Army Prays From Nearness, Not Performance.",
+    deepTitle: "The Clan Prays From Nearness, Not Performance.",
     scripture: "Prayer is relationship before it is routine.",
-    armyResonance:
-      "Intimacy over formality resonates deeply with the army because warriors cannot carry fire by performance alone. The ministry invites people to approach God honestly, reverently, and personally, so prayer becomes communion with the Father instead of a religious display.",
+    clanResonance:
+      "Intimacy over formality resonates deeply with the clan because warriors cannot carry fire by performance alone. The ministry invites people to approach God honestly, reverently, and personally, so prayer becomes communion with the Father instead of a religious display.",
     principles: [
       "Honesty before God is stronger than polished language.",
       "Reverence and tenderness can live in the same prayer.",
       "A heart connected to God can carry others with compassion.",
     ],
     practice:
-      "The prayer army makes room for worship, silence, confession, gratitude, and simple words from sincere hearts.",
+      "The clan makes room for worship, silence, confession, gratitude, and simple words from sincere hearts.",
   },
   {
     slug: "persistence",
     title: "Persistence",
     text: 'Inspired by the "push" (Pray Until Something Happens) mentality, we remain steadfast and patient in our waiting.',
-    deepTitle: "The Army Keeps Watch Until Breakthrough Comes.",
+    deepTitle: "The Clan Keeps Watch Until Breakthrough Comes.",
     scripture: "Persistence trains faith to remain steady when answers take time.",
-    armyResonance:
-      "Persistence resonates deeply with the army because the ministry is built around watches, not occasional moments. Prayer warriors learn to return to the place of intercession with patience, discipline, and hope, trusting God’s timing without abandoning the assignment.",
+    clanResonance:
+      "Persistence resonates deeply with the clan because the ministry is built around watches, not occasional moments. Prayer warriors learn to return to the place of intercession with patience, discipline, and hope, trusting God’s timing without abandoning the assignment.",
     principles: [
       "Delay is not permission to quit.",
       "Consistency forms spiritual stamina.",
       "Waiting can become worship when faith stays alive.",
     ],
     practice:
-      "Morning and evening rhythms help the army keep requests before God while guarding believers from discouragement and isolation.",
+      "Morning and evening rhythms help the clan keep requests before God while guarding believers from discouragement and isolation.",
   },
   {
     slug: "inclusivity",
     title: "Inclusivity",
     text: "We believe prayer is for everyone; we create an environment where all feel welcome to seek God, regardless of where they are on their journey.",
-    deepTitle: "The Army Makes Room for Every Seeking Heart.",
+    deepTitle: "The Clan Makes Room for Every Seeking Heart.",
     scripture: "Prayer is not reserved for the polished; it is open to the hungry.",
-    armyResonance:
-      "Inclusivity resonates deeply with the prayer army because people arrive with different burdens, backgrounds, and levels of confidence. The ministry keeps the door open so every person can receive covering, grow in faith, and learn the language of prayer without shame.",
+    clanResonance:
+      "Inclusivity resonates deeply with the clan because people arrive with different burdens, backgrounds, and levels of confidence. The ministry keeps the door open so every person can receive covering, grow in faith, and learn the language of prayer without shame.",
     principles: [
       "People are welcomed before they are instructed.",
       "Spiritual maturity grows best in a safe, truthful community.",
-      "The army carries the wounded without making them feel small.",
+      "The clan carries the wounded without making them feel small.",
     ],
     practice:
       "Requests, testimonies, and gatherings are handled with care so newcomers and seasoned believers can stand together.",
@@ -181,28 +181,28 @@ export const coreValues = [
     slug: "expectancy",
     title: "Expectancy",
     text: "We pray with a bold faith, fully expecting God to move, heal, and answer according to His perfect will.",
-    deepTitle: "The Army Prays With Holy Expectation.",
+    deepTitle: "The Clan Prays With Holy Expectation.",
     scripture: "Expectation keeps faith awake while surrender keeps it pure.",
-    armyResonance:
-      "Expectancy resonates deeply with the army because prayer is not a ceremonial ending; it is a living act of faith. The ministry teaches believers to anticipate God’s movement while trusting His wisdom, timing, and perfect will.",
+    clanResonance:
+      "Expectancy resonates deeply with the clan because prayer is not a ceremonial ending; it is a living act of faith. The ministry teaches believers to anticipate God’s movement while trusting His wisdom, timing, and perfect will.",
     principles: [
       "Bold faith asks without apology.",
       "Surrender protects expectation from presumption.",
-      "Answered prayer becomes fuel for the whole army.",
+      "Answered prayer becomes fuel for the whole clan.",
     ],
     practice:
-      "The army watches for testimony, encourages gratitude, and keeps hope visible while requests are being carried.",
+      "The clan watches for testimony, encourages gratitude, and keeps hope visible while requests are being carried.",
   },
 ];
 
-export const armyPillars = [
+export const clanPillars = [
   {
     slug: "covering",
     title: "Covering",
     text: "Prayer requests are carried with order, confidentiality, and pastoral sensitivity.",
-    deepTitle: "Covering Makes the Army Safe to Trust.",
-    armyResonance:
-      "Covering resonates deeply with the prayer army because people bring real burdens, not performance pieces. The ministry must be a place where requests are handled with discretion, intercession is carried with order, and vulnerable people are protected while they seek God.",
+    deepTitle: "Covering Makes the Clan Safe to Trust.",
+    clanResonance:
+      "Covering resonates deeply with the clan because people bring real burdens, not performance pieces. The ministry must be a place where requests are handled with discretion, intercession is carried with order, and vulnerable people are protected while they seek God.",
     principles: [
       "Confidentiality keeps trust intact.",
       "Order protects prayer from becoming noise.",
@@ -216,12 +216,12 @@ export const armyPillars = [
     title: "Formation",
     text: "Warriors are encouraged to grow in consistency, humility, faith, and shared responsibility.",
     deepTitle: "Formation Turns Zeal Into Steady Service.",
-    armyResonance:
-      "Formation resonates deeply with the prayer army because fire without maturity can burn out quickly. The ministry strengthens believers into consistent, humble, faithful warriors who understand that prayer is both devotion and responsibility.",
+    clanResonance:
+      "Formation resonates deeply with the clan because fire without maturity can burn out quickly. The ministry strengthens believers into consistent, humble, faithful warriors who understand that prayer is both devotion and responsibility.",
     principles: [
       "Consistency matters more than spiritual performance.",
       "Humility keeps authority submitted to God.",
-      "Shared responsibility helps the army carry more without breaking.",
+      "Shared responsibility helps the clan carry more without breaking.",
     ],
     practice:
       "Through regular watches, teaching, testimony, and accountability, believers learn to serve from spiritual depth rather than emotion alone.",
@@ -232,6 +232,6 @@ export function getCoreValueBySlug(slug: string) {
   return coreValues.find((value) => value.slug === slug);
 }
 
-export function getArmyPillarBySlug(slug: string) {
-  return armyPillars.find((pillar) => pillar.slug === slug);
+export function getClanPillarBySlug(slug: string) {
+  return clanPillars.find((pillar) => pillar.slug === slug);
 }

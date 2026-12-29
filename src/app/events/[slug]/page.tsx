@@ -62,9 +62,9 @@ export default async function EventPage({ params }: EventPageProps) {
 
   if (!event) {
     return (
-      <main className="bg-[#e6ebe7] px-5 pb-20 pt-36 text-[#07120d] sm:px-8 lg:px-10 lg:pt-48">
+      <main className="bg-[#e6ebe7] px-5 pb-20 pt-36 text-[#12070d] sm:px-8 lg:px-10 lg:pt-48">
         <div className="glass-panel mx-auto max-w-4xl p-8">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0d3a27]">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#3a0d27]">
             Upcoming Event
           </p>
           <h1 className="font-display mt-5 text-5xl font-light leading-none tracking-tighter">
@@ -72,7 +72,7 @@ export default async function EventPage({ params }: EventPageProps) {
           </h1>
           <Link
             href="/events"
-            className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#0d3a27]"
+            className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-[#3a0d27]"
           >
             <ArrowLeft size={18} weight="bold" />
             Back to events
@@ -163,26 +163,26 @@ export default async function EventPage({ params }: EventPageProps) {
             </div>
 
             <aside className="sanity-detail-aside">
-              <h2 className="text-sm font-bold uppercase tracking-[0.18em] text-[#0d3a27]">
+              <h2 className="text-sm font-bold uppercase tracking-[0.18em] text-[#3a0d27]">
                 Event details
               </h2>
-              <div className="mt-5 grid gap-3 text-sm leading-6 text-[#31473d]">
+              <div className="mt-5 grid gap-3 text-sm leading-6 text-[#47313d]">
                 <p className="border-b border-[var(--line)] pb-3">
-                  <strong className="block text-[#07120d]">Start</strong>
+                  <strong className="block text-[#12070d]">Start</strong>
                   {formatDate(event.startDate)}
                 </p>
                 {event.endDate ? (
                   <p className="border-b border-[var(--line)] pb-3">
-                    <strong className="block text-[#07120d]">End</strong>
+                    <strong className="block text-[#12070d]">End</strong>
                     {formatDate(event.endDate)}
                   </p>
                 ) : null}
                 <p className="border-b border-[var(--line)] pb-3">
-                  <strong className="block text-[#07120d]">Location</strong>
+                  <strong className="block text-[#12070d]">Location</strong>
                   {event.location || "Online ministry gathering"}
                 </p>
                 <p>
-                  <strong className="block text-[#07120d]">Status</strong>
+                  <strong className="block text-[#12070d]">Status</strong>
                   {event.status || "upcoming"}
                 </p>
               </div>

@@ -108,7 +108,7 @@ export const dailyDevotionalType = defineType({
       name: "mainImage",
       title: "Cover image",
       type: "image",
-      description: "Optional. The website uses the Ogya Ntom logo when this is empty.",
+      description: "Optional. The website uses the Fire Remnant Clan logo when this is empty.",
       options: { hotspot: true },
       fields: [
         defineField({

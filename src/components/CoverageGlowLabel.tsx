@@ -15,32 +15,32 @@ const defaultTheme: CoverageTheme = {
 
 const timezoneThemes: Record<string, CoverageTheme> = {
   "Africa/Accra": { color: "#ff7a1a", matched: true },
-  "Africa/Johannesburg": { color: "#34f5a4", matched: true },
-  "America/Anchorage": { color: "#34f5a4", matched: true },
-  "America/Chicago": { color: "#34f5a4", matched: true },
-  "America/Denver": { color: "#34f5a4", matched: true },
-  "America/Detroit": { color: "#34f5a4", matched: true },
-  "America/Halifax": { color: "#34f5a4", matched: true },
-  "America/Los_Angeles": { color: "#34f5a4", matched: true },
-  "America/New_York": { color: "#34f5a4", matched: true },
-  "America/Phoenix": { color: "#34f5a4", matched: true },
-  "America/Toronto": { color: "#34f5a4", matched: true },
-  "America/Vancouver": { color: "#34f5a4", matched: true },
+  "Africa/Johannesburg": { color: "#ff9a3c", matched: true },
+  "America/Anchorage": { color: "#ff9a3c", matched: true },
+  "America/Chicago": { color: "#ff9a3c", matched: true },
+  "America/Denver": { color: "#ff9a3c", matched: true },
+  "America/Detroit": { color: "#ff9a3c", matched: true },
+  "America/Halifax": { color: "#ff9a3c", matched: true },
+  "America/Los_Angeles": { color: "#ff9a3c", matched: true },
+  "America/New_York": { color: "#ff9a3c", matched: true },
+  "America/Phoenix": { color: "#ff9a3c", matched: true },
+  "America/Toronto": { color: "#ff9a3c", matched: true },
+  "America/Vancouver": { color: "#ff9a3c", matched: true },
   "Europe/Amsterdam": { color: "#cfb45f", matched: true },
   "Europe/Berlin": { color: "#cfb45f", matched: true },
-  "Europe/London": { color: "#34f5a4", matched: true },
+  "Europe/London": { color: "#ff9a3c", matched: true },
   "Europe/Stockholm": { color: "#cfb45f", matched: true },
 };
 
 const regionThemes: Record<string, CoverageTheme> = {
-  CA: { color: "#34f5a4", matched: true },
+  CA: { color: "#ff9a3c", matched: true },
   DE: { color: "#cfb45f", matched: true },
-  GB: { color: "#34f5a4", matched: true },
+  GB: { color: "#ff9a3c", matched: true },
   GH: { color: "#ff7a1a", matched: true },
   NL: { color: "#cfb45f", matched: true },
   SE: { color: "#cfb45f", matched: true },
-  US: { color: "#34f5a4", matched: true },
-  ZA: { color: "#34f5a4", matched: true },
+  US: { color: "#ff9a3c", matched: true },
+  ZA: { color: "#ff9a3c", matched: true },
 };
 
 function detectCoverageTheme(): CoverageTheme {

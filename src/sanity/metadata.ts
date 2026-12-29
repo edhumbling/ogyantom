@@ -12,10 +12,10 @@ type ContentMetadataOptions = {
 };
 
 const fallbackImage = {
-  url: "/brand/ogya-ntom-prayer-logo.png",
+  url: "/brand/fire-remnant-clan-logo.png",
   width: 1039,
   height: 719,
-  alt: "Ogya Ntom Prayer Army logo",
+  alt: "Fire Remnant Clan logo",
 };
 
 export function getContentOpenGraphImage(image?: SanityImage, altFallback?: string) {
@@ -29,7 +29,7 @@ export function getContentOpenGraphImage(image?: SanityImage, altFallback?: stri
     url: imageUrl,
     width: 1200,
     height: 630,
-    alt: image?.alt || altFallback || "Ogya Ntom Prayer Army",
+    alt: image?.alt || altFallback || "Fire Remnant Clan",
   };
 }
 

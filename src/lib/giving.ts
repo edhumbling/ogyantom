@@ -24,7 +24,7 @@ export const givingOptions: GivingOption[] = [
     kind: "recurring",
     title: "Recurring Giving",
     label: "Give Recurring",
-    text: "Set up ongoing support so the prayer army can serve with consistency month after month.",
+    text: "Set up ongoing support so the clan can serve with consistency month after month.",
     href: "/support/give/recurring",
     paystackUrl: "https://paystack.shop/pay/ogyaa",
   },
